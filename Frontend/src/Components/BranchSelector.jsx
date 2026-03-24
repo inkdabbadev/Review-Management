@@ -11,7 +11,7 @@ export default function BranchSelector({ selectedBranch, onBranchChange }) {
   });
 
   useEffect(() => {
-    fetch("https://review-management-back.onrender.com/api/branches")
+    fetch("https://review-management-back-xdsl.onrender.com/api/branches")
       .then((res) => res.json())
       .then((data) => {
         setBranches(data);
@@ -29,7 +29,7 @@ export default function BranchSelector({ selectedBranch, onBranchChange }) {
     e.preventDefault();
 
     try {
-      const res = await fetch("https://review-management-back.onrender.com/api/branches", {
+      const res = await fetch("https://review-management-back-xdsl.onrender.com/api/branches", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form),

@@ -9,7 +9,7 @@ export default function ReviewsList({ branchId }) {
 
     setLoading(true);
 
-    fetch(`https://review-management-back.onrender.com/api/reviews?branchId=${branchId}`)
+    fetch(`https://review-management-back-xdsl.onrender.com/api/reviews?branchId=${branchId}`)
       .then((res) => res.json())
       .then((data) => {
         setReviews(data.reviews || []);
