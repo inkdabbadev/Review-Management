@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "branch": "Mogappair",
+    "rating": 5,
+    "content": "Sweets were fresh and delicious. Especially loved the mysore pak."
+  },
+  {
+    "id": 2,
+    "branch": "Mogappair",
+    "rating": 4,
+    "content": "Good quality sweets and friendly staff."
+  },
+  {
+    "id": 3,
+    "branch": "Mogappair",
+    "rating": 3,
+    "content": "Taste was okay but service could be improved."
+  },
+  {
+    "id": 4,
+    "branch": "Mogappair",
+    "rating": 2,
+    "content": "Too crowded and billing took a long time."
+  },
+  {
+    "id": 5,
+    "branch": "Mogappair",
+    "rating": 1,
+    "content": "Staff were rude and not attentive."
+  },
+  {
+    "id": 6,
+    "branch": "Mogappair",
+    "rating": 0,
+    "content": "Very bad experience. Completely dissatisfied."
+  },
+
+  {
+    "id": 7,
+    "branch": "Anna Nagar",
+    "rating": 5,
+    "content": "Excellent quality and very hygienic place."
+  },
+  {
+    "id": 8,
+    "branch": "Anna Nagar",
+    "rating": 4,
+    "content": "Great taste and good packaging."
+  },
+  {
+    "id": 9,
+    "branch": "Anna Nagar",
+    "rating": 3,
+    "content": "Average experience, nothing special."
+  },
+  {
+    "id": 10,
+    "branch": "Anna Nagar",
+    "rating": 2,
+    "content": "Billing was slow during peak hours."
+  },
+  {
+    "id": 11,
+    "branch": "Anna Nagar",
+    "rating": 1,
+    "content": "Poor service and unhelpful staff."
+  },
+
+  {
+    "id": 12,
+    "branch": "T Nagar",
+    "rating": 5,
+    "content": "Authentic traditional sweets, loved everything."
+  },
+  {
+    "id": 13,
+    "branch": "T Nagar",
+    "rating": 4,
+    "content": "Nice variety of sweets and snacks."
+  },
+  {
+    "id": 14,
+    "branch": "T Nagar",
+    "rating": 3,
+    "content": "Good taste but prices are slightly high."
+  },
+  {
+    "id": 15,
+    "branch": "T Nagar",
+    "rating": 2,
+    "content": "Shop was overcrowded and seating was limited."
+  },
+
+  {
+    "id": 16,
+    "branch": "Velachery",
+    "rating": 5,
+    "content": "Perfect place for gifting sweets. Excellent packaging."
+  },
+  {
+    "id": 17,
+    "branch": "Velachery",
+    "rating": 4,
+    "content": "Fresh sweets and quick service."
+  },
+  {
+    "id": 18,
+    "branch": "Velachery",
+    "rating": 3,
+    "content": "Decent experience but waiting time was long."
+  },
+  {
+    "id": 19,
+    "branch": "Velachery",
+    "rating": 2,
+    "content": "Prices are high compared to nearby shops."
+  },
+  {
+    "id": 20,
+    "branch": "Velachery",
+    "rating": 1,
+    "content": "Very poor customer handling."
+  },
+  {
+    "id": 21,
+    "branch": "Velachery",
+    "rating": 1,
+    "content": "sdf"
+  },
+  {
+    "id": 22,
+    "branch": "Velachery",
+    "rating": 1,
+    "content": "sdf"
+  }
+]
